@@ -1,0 +1,16 @@
+# Pastas de ambiente virtual
+.venv/
+venv/
+ENV/
+
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos de saída gerados (planilhas do cliente)
+*.xlsx
+*.csv
+
+# Configurações do editor
+.vscode/
+.idea/
